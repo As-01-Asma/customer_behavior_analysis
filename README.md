@@ -13,19 +13,19 @@
 | 📋 Business Problem | [Business Problem Document](<Business Problem Document.pdf>) |
 | 📑 Project Documentation | [Customer Shopping Behavior Analysis PDF](<Customer-Shopping-Behavior-Analysis .pdf>) |
 
-### 🐍 2. Data Analysis
-
-| Resource | File |
-|---|---|
-| 🐍 Python Analysis | [Jupyter Notebook](Customer_Shopping_Behavior_Analysis.ipynb) |
-| 🗄️ SQL Business Analysis | [SQL Queries](customer_behavior_queries.sql) |
-
-### 📊 3. Power BI Dashboard
+### 📊 2. Power BI Dashboard
 
 | Resource | File |
 |---|---|
 | 🖼️ Dashboard Preview | [View Dashboard Image](customer_behaviour_dashboard.png) |
 | 📊 Interactive Dashboard | [Power BI PBIX File](customer_behavior_dashboard.pbix) |
+
+### 🐍 3. Python & SQL Analysis
+
+| Resource | File |
+|---|---|
+| 🐍 Python Analysis | [Jupyter Notebook](Customer_Shopping_Behavior_Analysis.ipynb) |
+| 🗄️ SQL Business Analysis | [SQL Queries](customer_behavior_queries.sql) |
 
 ### 📁 4. Dataset & Data Validation
 
@@ -378,6 +378,6 @@ Overall, the project demonstrates how data analytics can help businesses underst
 
 ### 👩‍💻 About This Project
 
-**Project Category:** Customer Behavior Analytics
+**📌 Project Category:** Customer Behavior Analytics
 
-**Focus Areas:** Python | SQL | Power BI | Data Analysis | Business Insights
+**🎯 Focus Areas:** Python | SQL | Power BI | Data Analysis | Business Insights
