@@ -5,10 +5,28 @@
 
 ---
 
+## ⚡ Repository Quick Access
+
+| Resource | File |
+|---|---|
+| 📄 Business Problem | [Business Problem Document](<Business Problem Document.pdf>) |
+| 📄 Project Documentation | [Customer Shopping Behavior Analysis PDF](<Customer-Shopping-Behavior-Analysis .pdf>) |
+| 📓 Python Notebook | [Customer Shopping Behavior Analysis](Customer_Shopping_Behavior_Analysis.ipynb) |
+| 🗄️ SQL Queries | [Customer Behavior Queries](customer_behavior_queries.sql) |
+| 🔍 Validation Queries | [Data Validation SQL](customer_data_validation_queries.sql) |
+| 📑 Validation Report | [Validation Report](Customer_Shopping_Behavior_Validation_Report.pdf) |
+| 📊 Power BI Dashboard | [Open Dashboard (.pbix)](customer_behavior_dashboard.pbix) |
+| 📁 Dataset (CSV) | [Customer Shopping Behavior](customer_shopping_behavior.csv) |
+| 📁 Dataset (Excel) | [Customer Shopping Behavior](customer_shopping_behavior.xls) |
+| 🏗️ Architecture | [Project Architecture](project_architecture.png) |
+| 🧩 Data Model | [Model View](model_view.png) |
+| 🖼️ Dashboard Preview | [Dashboard Image](customer_behaviour_dashboard.png) |
+
+---
+
 ## 📑 Table of Contents
 
 - 🛍️ [Project Overview](#project-overview)
-- ⚡ [Repository Quick Access](#repository-quick-access)
 - 📄 [Business Problem Statement](#business-problem-statement)
 - 🐍 [Python Analysis](#python-analysis)
 - 🔍 [Data Validation](#data-validation)
@@ -46,45 +64,6 @@ The project also examines customer spending, subscription behavior, product perf
 - 🔄 **Subscriber Customers:** 27%
 
 **Technologies:** Python (Jupyter Notebook), SQL (PostgreSQL), and Power BI.
-
----
-
-## ⚡ Repository Quick Access
-
-Access the project files directly from the links below without searching through the repository manually.
-
-### 📄 Business Documentation
-
-- 📘 [Business Problem Document](<Business Problem Document.pdf>)
-- 📄 [Customer Shopping Behavior Analysis PDF](<Customer-Shopping-Behavior-Analysis .pdf>)
-
-### 🐍 Python Analysis
-
-- 📓 [Customer Shopping Behavior Analysis Notebook](Customer_Shopping_Behavior_Analysis.ipynb)
-
-### 🔍 Data Validation
-
-- 📑 [Customer Shopping Behavior Validation Report](Customer_Shopping_Behavior_Validation_Report.pdf)
-- 🗄️ [Data Validation SQL Queries](customer_data_validation_queries.sql)
-
-### 🖼️ Project Images
-
-- 🏗️ [Project Architecture](project_architecture.png)
-- 🧩 [Model View](model_view.png)
-- 📊 [Customer Behaviour Dashboard Image](customer_behaviour_dashboard.png)
-
-### 📊 Power BI
-
-- 📈 [Power BI Dashboard File](customer_behavior_dashboard.pbix)
-
-### 🗄️ SQL Analysis
-
-- 📋 [Customer Behavior SQL Queries](customer_behavior_queries.sql)
-
-### 📁 Dataset Files
-
-- 📄 [Customer Shopping Behavior CSV](customer_shopping_behavior.csv)
-- 📊 [Customer Shopping Behavior Excel File](customer_shopping_behavior.xls)
 
 ---
 
@@ -137,8 +116,8 @@ Key activities:
 
 ### Validation Files
 
-- 📑 [Validation Report](Customer_Shopping_Behavior_Validation_Report.pdf)
-- 🗄️ [Validation SQL Queries](customer_data_validation_queries.sql)
+- 📑 [Customer Shopping Behavior Validation Report](Customer_Shopping_Behavior_Validation_Report.pdf)
+- 🗄️ [Data Validation SQL Queries](customer_data_validation_queries.sql)
 
 This validation step helped verify the accuracy of the data used for dashboard reporting and business analysis.
 
