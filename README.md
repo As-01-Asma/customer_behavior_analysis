@@ -6,18 +6,22 @@
 ---
 
 ## 📑 Table of Contents
+
 - 🛍️ [Project Overview](#project-overview)
+- 📂 [Repository Quick Access](#repository-quick-access)
+- 📄 [Business Problem Statement](#business-problem-statement)
+- 🐍 [Python Analysis](#python-analysis)
+- 🔍 [Data Validation](#data-validation)
+- 🖼️ [Project Images](#project-images)
+- 📊 [Power BI Dashboard](#power-bi-dashboard)
+- 🗄️ [SQL Analysis](#sql-analysis)
+- 📁 [Dataset Description](#dataset-description)
+- 🧩 [Model View](#model-view)
 - 🏗️ [Project Architecture](#project-architecture)
-- 📂 [Dataset Description](#dataset-description)
 - 🔎 [Key Analysis Areas](#key-analysis-areas)
 - 🛠️ [Tools & Technologies](#tools--technologies)
-- 📊 [Dashboard Concept](#dashboard-concept)
-- 🧩 [Model View](#model-view)
-- 🖼️ [Power BI Dashboard](#power-bi-dashboard)
 - 🔄 [Project Workflow](#project-workflow)
-- 🗂️ [Project Structure](#project-structure)
 - ▶️ [How to Run](#how-to-run)
-- 🔍 [Data Validation](#data-validation)
 - 💼 [Business Value](#business-value)
 - 📌 [Business Recommendations](#business-recommendations)
 - 🗄️ [SQL Insights](#sql-insights)
@@ -41,11 +45,199 @@ The project also examines customer spending, subscription behavior, product perf
 - 👥 **Non-Subscriber Customers:** 73%
 - 🔄 **Subscriber Customers:** 27%
 
-Technologies used: **Python (Jupyter Notebook), SQL (PostgreSQL), and Power BI**.
+**Technologies:** Python (Jupyter Notebook), SQL (PostgreSQL), and Power BI.
 
 ---
 
-## Project Architecture
+## 📂 Repository Quick Access
+
+Access the project files directly from the links below.
+
+### 📄 Business Documentation
+
+- 📘 [Business Problem Document](<Business Problem Document.pdf>)
+- 📄 [Customer Shopping Behavior Analysis PDF](<Customer-Shopping-Behavior-Analysis .pdf>)
+
+### 🐍 Python Analysis
+
+- 📓 [Customer Shopping Behavior Analysis Notebook](Customer_Shopping_Behavior_Analysis.ipynb)
+
+### 🔍 Data Validation
+
+- 📑 [Customer Shopping Behavior Validation Report](Customer_Shopping_Behavior_Validation_Report.pdf)
+- 🗄️ [Data Validation SQL Queries](customer_data_validation_queries.sql)
+
+### 🖼️ Project Images
+
+- 🏗️ [Project Architecture](project_architecture.png)
+- 🧩 [Model View](model_view.png)
+- 📊 [Customer Behaviour Dashboard Image](customer_behaviour_dashboard.png)
+
+### 📊 Power BI
+
+- 📈 [Power BI Dashboard File](customer_behavior_dashboard.pbix)
+
+### 🗄️ SQL Analysis
+
+- 📋 [Customer Behavior SQL Queries](customer_behavior_queries.sql)
+
+### 📁 Dataset Files
+
+- 📄 [Customer Shopping Behavior CSV](customer_shopping_behavior.csv)
+- 📊 [Customer Shopping Behavior Excel File](customer_shopping_behavior.xls)
+
+---
+
+## 📄 Business Problem Statement
+
+The project focuses on understanding customer purchasing behavior and identifying factors that influence retail sales and customer engagement.
+
+The analysis addresses questions related to:
+
+- Customer purchasing patterns
+- Discount usage and its impact on spending
+- Product and category performance
+- Customer ratings and preferences
+- Subscription behavior
+- Repeat purchases
+- Customer segmentation
+- Shipping preferences
+
+The objective is to convert transactional data into actionable insights that support better business decisions.
+
+---
+
+## 🐍 Python Analysis
+
+Python was used for data cleaning, transformation, and exploratory data analysis.
+
+**Notebook:** [Customer_Shopping_Behavior_Analysis.ipynb](Customer_Shopping_Behavior_Analysis.ipynb)
+
+Key activities:
+
+- Data inspection and understanding
+- Handling missing values
+- Checking duplicate records
+- Data cleaning and transformation
+- Creating useful customer categories
+- Exploratory data analysis
+- Preparing data for SQL analysis
+
+---
+
+## 🔍 Data Validation
+
+**Data accuracy and consistency were checked by comparing SQL query results with Power BI dashboard data.**
+
+### Validation Activities
+
+- 🗄️ **SQL Record Count:** Used `COUNT(*)` to verify the total number of records in the SQL table.
+- 📊 **Power BI Cross-Check:** Compared the SQL record count with the total displayed in the Power BI Matrix visual.
+- ✅ **Consistency Check:** Used this comparison to check that the data represented in Power BI was consistent with the SQL table.
+
+### Validation Files
+
+- 📑 [Validation Report](Customer_Shopping_Behavior_Validation_Report.pdf)
+- 🗄️ [Validation SQL Queries](customer_data_validation_queries.sql)
+
+This validation step helped verify the accuracy of the data used for dashboard reporting and business analysis.
+
+---
+
+## 🖼️ Project Images
+
+### 🏗️ Project Architecture
+
+![Project Architecture](project_architecture.png)
+
+### 🧩 Model View
+
+![Model View](model_view.png)
+
+---
+
+## 📊 Power BI Dashboard
+
+**Power BI File:** [customer_behavior_dashboard.pbix](customer_behavior_dashboard.pbix)
+
+![Customer Behaviour Dashboard](customer_behaviour_dashboard.png)
+
+The final dashboard visualizes customer trends, revenue insights, discount impact, and segmentation analysis.
+
+### Dashboard Highlights
+
+- 📈 Key Performance Indicators (KPIs)
+- 👥 Customer segmentation
+- 💵 Revenue trends
+- 💸 Discount effectiveness
+- 🚚 Shipping distribution
+
+---
+
+## 🗄️ SQL Analysis
+
+**SQL File:** [customer_behavior_queries.sql](customer_behavior_queries.sql)
+
+SQL (PostgreSQL) was used to perform business analysis and identify customer and product trends.
+
+The analysis includes:
+
+- Discount usage analysis
+- Product rating analysis
+- Top-performing products
+- Revenue by gender
+- Revenue by age group
+- Shipping preference analysis
+- Subscription analysis
+- Repeat-purchase analysis
+- Customer segmentation
+
+---
+
+## 📁 Dataset Description
+
+**Dataset Files:**
+
+- [customer_shopping_behavior.csv](customer_shopping_behavior.csv)
+- [customer_shopping_behavior.xls](customer_shopping_behavior.xls)
+
+### Dataset Overview
+
+- 📊 **Total Records:** 3,900
+- 🗂️ **Total Columns:** 18
+
+### Key Attributes
+
+- 👤 Customer demographics (Age, Gender, Location, Subscription Status)
+- 🛒 Purchase details (Item Purchased, Category, Purchase Amount, Season, Size, Color)
+- 💸 Discount indicators
+- ⭐ Customer ratings and reviews
+- 🔁 Purchase frequency
+- 🚚 Shipping preferences
+
+---
+
+## 🧩 Model View
+
+![Model View](model_view.png)
+
+The model consists of a single main table named **`public customer`**.
+
+### Fields in `public customer`
+
+- **customer_id** – Unique customer identifier
+- **Age Category Clean** – Cleaned age classification
+- **age_group** – Grouped age segments
+- **gender** – Customer gender
+- **category** – Product category
+- **item_purchased** – Purchased item
+- **Color** – Product color
+- **discount_applied** – Indicates if discount was used
+- **Frequency of Purchases** – Purchase frequency indicator
+
+---
+
+## 🏗️ Project Architecture
 
 ![Project Architecture](project_architecture.png)
 
@@ -63,23 +255,7 @@ Business Insights & Recommendations
 
 ---
 
-## Dataset Description
-
-- 📊 **Total Records:** 3,900
-- 🗂️ **Total Columns:** 18
-
-### Key Attributes
-
-- 👤 Customer demographics (Age, Gender, Location, Subscription Status)
-- 🛒 Purchase details (Item Purchased, Category, Purchase Amount, Season, Size, Color)
-- 💸 Discount indicators
-- ⭐ Customer ratings and reviews
-- 🔁 Purchase frequency
-- 🚚 Shipping preferences
-
----
-
-## Key Analysis Areas
+## 🔎 Key Analysis Areas
 
 - 🛍️ Customer buying behavior
 - 🔄 Repeat vs one-time buyers
@@ -102,56 +278,17 @@ Business Insights & Recommendations
 
 ---
 
-## Tools & Technologies
+## 🛠️ Tools & Technologies
 
 - 🐍 **Python** – Data cleaning, transformation, exploratory analysis
 - 🗄️ **SQL (PostgreSQL)** – Business queries and segmentation
 - 🔍 **SQL Data Validation** – Record-count verification and cross-checking with Power BI
 - 📊 **Power BI** – Data visualization and dashboard reporting
+- 📓 **Jupyter Notebook** – Python analysis environment
 
 ---
 
-## Dashboard Concept
-
-The dashboard highlights:
-
-- 📈 Key Performance Indicators (KPIs)
-- 👥 Customer segmentation
-- 💵 Revenue trends
-- 💸 Discount effectiveness
-- 🚚 Shipping distribution
-
----
-
-## Model View
-
-![Model View](model_view.png)
-
-The model consists of a single main table named **`public customer`**.
-
-### Fields in `public customer`
-
-- **customer_id** – Unique customer identifier
-- **Age Category Clean** – Cleaned age classification
-- **age_group** – Grouped age segments
-- **gender** – Customer gender
-- **category** – Product category
-- **item_purchased** – Purchased item
-- **Color** – Product color
-- **discount_applied** – Indicates if discount was used
-- **Frequency of Purchases** – Purchase frequency indicator
-
----
-
-## Power BI Dashboard
-
-![Customer Behaviour Dashboard](customer_behaviour_dashboard.png)
-
-The final dashboard visualizes customer trends, revenue insights, discount impact, and segmentation analysis.
-
----
-
-## Project Workflow
+## 🔄 Project Workflow
 
 1. 📥 Data collection
 2. 🧹 Data cleaning using Python
@@ -163,46 +300,19 @@ The final dashboard visualizes customer trends, revenue insights, discount impac
 
 ---
 
-## Project Structure
+## ▶️ How to Run
 
-```text
-Customer-Behaviour-Analysis/
-├── Business Problem Document.pdf
-├── customer_behavior_queries.sql
-├── customer_shopping_behavior.csv
-├── customer_shopping_behavior.xls
-├── customer_data_validation_queries...
-├── project_architecture.png
-├── model_view.png
-├── customer_behaviour_dashboard.png
-└── README.md
-```
+1. Clone the repository.
+2. Install the required Python libraries, such as `pandas`.
+3. Open and run `Customer_Shopping_Behavior_Analysis.ipynb`.
+4. Import the dataset into PostgreSQL.
+5. Execute the SQL analysis queries.
+6. Execute the data validation queries.
+7. Open `customer_behavior_dashboard.pbix` in Power BI Desktop.
 
 ---
 
-## How to Run
-
-1. Clone the repository
-2. Install required Python libraries (`pandas`)
-3. Run the available Jupyter notebook files
-4. Execute SQL queries in PostgreSQL
-5. Open the Power BI dashboard
-
----
-
-## 🔍 Data Validation
-
-**Data accuracy and consistency were checked by comparing SQL query results with Power BI dashboard data.**
-
-- 🗄️ **SQL Record Count:** Used `COUNT(*)` to verify the total number of records in the SQL table.
-- 📊 **Power BI Cross-Check:** Compared the SQL record count with the total displayed in the Power BI Matrix visual.
-- ✅ **Consistency Check:** Used this comparison to check that the data represented in Power BI was consistent with the SQL table.
-
-This validation step helped verify the accuracy of the data used for dashboard reporting and business analysis.
-
----
-
-## Business Value
+## 💼 Business Value
 
 - 🤝 Improves customer targeting
 - 📈 Optimizes marketing strategies
@@ -246,7 +356,7 @@ This validation step helped verify the accuracy of the data used for dashboard r
 
 ---
 
-## Conclusion
+## ✅ Conclusion
 
 This project demonstrates a customer behavior analysis workflow integrating **Python, SQL, and Power BI** to transform raw transactional data into actionable business insights.
 
