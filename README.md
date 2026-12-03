@@ -88,9 +88,9 @@ The objective is to convert transactional data into actionable insights that sup
 
 ## 🐍 Python Analysis
 
-Python was used for data cleaning, transformation, and exploratory data analysis.
-
 **Notebook:** [Customer_Shopping_Behavior_Analysis.ipynb](Customer_Shopping_Behavior_Analysis.ipynb)
+
+Python was used for data cleaning, transformation, and exploratory data analysis.
 
 Key activities:
 
@@ -125,13 +125,7 @@ This validation step helped verify the accuracy of the data used for dashboard r
 
 ## 🖼️ Project Images
 
-### 🏗️ Project Architecture
-
-![Project Architecture](project_architecture.png)
-
-### 🧩 Model View
-
-![Model View](model_view.png)
+This project includes architecture, data model, and dashboard visuals. Each visual is displayed in its respective dedicated section below to avoid duplication.
 
 ---
 
@@ -344,3 +338,5 @@ The analysis identified patterns in customer spending, discount usage, product r
 **An important part of the project was validating data consistency between SQL and Power BI**, helping ensure that the dashboard was based on verified record counts.
 
 Overall, the project demonstrates how data analytics can help businesses understand customer behavior and make informed, data-driven decisions.
+
+---
