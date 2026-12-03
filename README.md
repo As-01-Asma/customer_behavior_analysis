@@ -32,7 +32,7 @@ The analysis focuses on buying trends, repeat purchases, discount usage, demogra
 
 The project also examines customer spending, subscription behavior, product performance, and repeat-purchase patterns to identify opportunities for improving customer engagement and business performance.
 
-### Key Business Metrics
+### 📊 Key Business Metrics
 
 - 📊 **Total Customer Records:** 3,900
 - 💵 **Average Order Value:** $59.76
@@ -93,7 +93,7 @@ This represents a complete end-to-end analytics workflow from raw data to action
 - 🏷️ Product and category performance
 - 💵 Revenue analysis by customer demographics
 
-### Key Business Findings
+### 💡 Key Business Findings
 
 - 💵 **Average Order Value:** Customers had an average order value of $59.76.
 - ⭐ **Customer Ratings:** The average customer rating was 3.75/5.
@@ -206,46 +206,46 @@ Customer-Behaviour-Analysis/
 
 ---
 
-## Business Recommendations
+## 📌 Business Recommendations
 
 - 🎯 **Target High-Value Customers** - Focus on customer groups with higher revenue contribution, particularly Young Adults.
-- 💵 **Use Strategic Discount Campaigns** - Review discount usage patterns and customer purchasing behavior to improve promotional strategies.
+- 💸 **Use Strategic Discount Campaigns** - Review discount usage patterns and customer purchasing behavior to improve promotional strategies.
 - 🔄 **Encourage Repeat Purchases** - Use loyalty initiatives to encourage continued purchases and strengthen customer engagement.
-- 📦 **Optimize Logistics Strategy** - Review shipping preferences and customer spending patterns to improve the shipping experience.
+- 🚚 **Optimize Logistics Strategy** - Review shipping preferences and customer spending patterns to improve the shipping experience.
 - 📊 **Leverage Analytics for Growth** - Use customer and product insights to support business decisions.
 
-### Recommendations Based on Analysis
+### 💡 Recommendations Based on Analysis
 
-- **Boost Subscriptions** - Only 27% of customers are subscribers. Focus on subscription growth and customer retention.
-- **Improve Outerwear** - Outerwear was the lowest-performing category in revenue and sales.
-- **Product Positioning** - Promote Clothing, the strongest product category.
-- **Targeted Marketing** - Focus on Young Adults, the highest-revenue age group.
+- 📦 **Boost Subscriptions** - Only 27% of customers are subscribers. Focus on subscription growth and customer retention.
+- 🧥 **Improve Outerwear** - Outerwear was the lowest-performing category in revenue and sales.
+- 👕 **Product Positioning** - Promote Clothing, the strongest product category.
+- 👥 **Targeted Marketing** - Focus on Young Adults, the highest-revenue age group.
 
 ---
 
-## SQL Insights
+## 🗄️ SQL Insights
 
 The SQL analysis identified the following business insights:
 
-1. **Discounts** - Discount users made high-value purchases.
+1. 💸 **Discounts** - Discount users made high-value purchases.
 
-2. **Discount Usage** - Hats had the highest discount usage rate.
+2. 🧢 **Discount Usage** - Hats had the highest discount usage rate.
 
-3. **Product Ratings** - Gloves had the highest average rating.
+3. ⭐ **Product Ratings** - Gloves had the highest average rating.
 
-4. **Product Analysis** - Identified the top three products in each category.
+4. 🏆 **Product Analysis** - Identified the top three products in each category.
 
-5. **Revenue by Gender** - Male customers generated more revenue than female customers.
+5. 👥 **Revenue by Gender** - Male customers generated more revenue than female customers.
 
-6. **Age Groups** - Young Adults had the highest revenue.
+6. 📊 **Age Groups** - Young Adults had the highest revenue.
 
-7. **Shipping** - Express-shipping customers spent slightly more on average than standard-shipping customers.
+7. 🚚 **Shipping** - Express-shipping customers spent slightly more on average than standard-shipping customers.
 
-8. **Subscriptions** - Non-subscribers generated more revenue than subscribers.
+8. 📦 **Subscriptions** - Non-subscribers generated more revenue than subscribers.
 
-9. **Repeat Purchases** - Subscribers had a higher repeat-purchase rate than non-subscribers (90.98% vs. 88.44%).
+9. 🔄 **Repeat Purchases** - Subscribers had a higher repeat-purchase rate than non-subscribers (90.98% vs. 88.44%).
 
-10. **Customer Segments** - Most customers were in the Loyal group.
+10. 🤝 **Customer Segments** - Most customers were in the Loyal group.
 
 ---
 
