@@ -17,6 +17,7 @@
 - 🔄 [Project Workflow](#project-workflow)
 - 🗂️ [Project Structure](#project-structure)
 - ▶️ [How to Run](#how-to-run)
+- 🔍 [Data Validation](#data-validation)
 - 💼 [Business Value](#business-value)
 - 📌 [Business Recommendations](#business-recommendations)
 - 🗄️ [SQL Insights](#sql-insights)
@@ -48,7 +49,7 @@ Technologies used: **Python (Jupyter Notebook), SQL (PostgreSQL), and Power BI**
 
 ![Project Architecture](project_architecture.png)
 
-```
+```text
 Raw CSV Data
       ↓
 Python (Data Cleaning & EDA)
@@ -59,8 +60,6 @@ Power BI (Dashboard & Visualization)
       ↓
 Business Insights & Recommendations
 ```
-
-This represents a complete end-to-end analytics workflow from raw data to actionable insights.
 
 ---
 
@@ -95,10 +94,10 @@ This represents a complete end-to-end analytics workflow from raw data to action
 
 ### 💡 Key Business Findings
 
-- 💵 **Average Order Value:** Customers had an average order value of $59.76.
-- ⭐ **Customer Ratings:** The average customer rating was 3.75/5.
-- 📦 **Subscription Distribution:** 73% of customers were non-subscribers, while 27% were subscribers.
-- 👥 **Customer Segmentation:** Customers were analyzed based on purchase category, age group, and shipping preference.
+- 💵 **Average Order Value:** $59.76
+- ⭐ **Average Customer Rating:** 3.75/5
+- 📦 **Subscription Distribution:** 73% non-subscribers and 27% subscribers.
+- 👥 **Customer Segmentation:** Analyzed customers by purchase category, age group, and shipping preference.
 - 🔄 **Repeat Purchases:** Subscribers showed a higher repeat-purchase rate than non-subscribers.
 
 ---
@@ -107,6 +106,7 @@ This represents a complete end-to-end analytics workflow from raw data to action
 
 - 🐍 **Python** – Data cleaning, transformation, exploratory analysis
 - 🗄️ **SQL (PostgreSQL)** – Business queries and segmentation
+- 🔍 **SQL Data Validation** – Record-count verification and cross-checking with Power BI
 - 📊 **Power BI** – Data visualization and dashboard reporting
 
 ---
@@ -120,8 +120,6 @@ The dashboard highlights:
 - 💵 Revenue trends
 - 💸 Discount effectiveness
 - 🚚 Shipping distribution
-
-The analysis also helps explore subscription patterns, product category performance, age-group revenue, and customer purchasing behavior.
 
 ---
 
@@ -143,8 +141,6 @@ The model consists of a single main table named **`public customer`**.
 - **discount_applied** – Indicates if discount was used
 - **Frequency of Purchases** – Purchase frequency indicator
 
-This structure combines demographic and purchase behavior data to support segmentation and reporting.
-
 ---
 
 ## Power BI Dashboard
@@ -158,19 +154,18 @@ The final dashboard visualizes customer trends, revenue insights, discount impac
 ## Project Workflow
 
 1. 📥 Data collection
-2. 🧹 Data cleaning (Python)
-3. 🔎 Exploratory analysis
-4. 🗄️ SQL-based insights
-5. 📊 Dashboard development
-6. 💡 Business recommendations
+2. 🧹 Data cleaning using Python
+3. 🔎 Exploratory data analysis
+4. 🗄️ SQL-based business analysis and insights
+5. 📊 Dashboard development in Power BI
+6. 🔍 **Data Validation and Cross-Verification**
+7. 💡 Business recommendations
 
 ---
 
 ## Project Structure
 
-All project files and supporting resources are maintained in the main repository directory.
-
-```
+```text
 Customer-Behaviour-Analysis/
 ├── Business Problem Document.pdf
 ├── customer_behavior_queries.sql
@@ -195,6 +190,18 @@ Customer-Behaviour-Analysis/
 
 ---
 
+## 🔍 Data Validation
+
+**Data accuracy and consistency were checked by comparing SQL query results with Power BI dashboard data.**
+
+- 🗄️ **SQL Record Count:** Used `COUNT(*)` to verify the total number of records in the SQL table.
+- 📊 **Power BI Cross-Check:** Compared the SQL record count with the total displayed in the Power BI Matrix visual.
+- ✅ **Consistency Check:** Used this comparison to check that the data represented in Power BI was consistent with the SQL table.
+
+This validation step helped verify the accuracy of the data used for dashboard reporting and business analysis.
+
+---
+
 ## Business Value
 
 - 🤝 Improves customer targeting
@@ -203,20 +210,21 @@ Customer-Behaviour-Analysis/
 - 💵 Enables data-driven pricing decisions
 - 🔎 Identifies high-revenue customer groups and purchasing patterns
 - 📦 Highlights subscription opportunities and repeat-purchase behavior
+- ✅ Emphasizes data reliability through SQL validation and Power BI cross-verification
 
 ---
 
 ## 📌 Business Recommendations
 
 - 🎯 **Target High-Value Customers** - Focus on customer groups with higher revenue contribution, particularly Young Adults.
-- 💸 **Use Strategic Discount Campaigns** - Review discount usage patterns and customer purchasing behavior to improve promotional strategies.
-- 🔄 **Encourage Repeat Purchases** - Use loyalty initiatives to encourage continued purchases and strengthen customer engagement.
-- 🚚 **Optimize Logistics Strategy** - Review shipping preferences and customer spending patterns to improve the shipping experience.
+- 💸 **Use Strategic Discount Campaigns** - Review discount usage patterns to improve promotional strategies.
+- 🔄 **Encourage Repeat Purchases** - Use loyalty initiatives to strengthen customer engagement.
+- 🚚 **Optimize Logistics Strategy** - Review shipping preferences and customer spending patterns.
 - 📊 **Leverage Analytics for Growth** - Use customer and product insights to support business decisions.
 
 ### 💡 Recommendations Based on Analysis
 
-- 📦 **Boost Subscriptions** - Only 27% of customers are subscribers. Focus on subscription growth and customer retention.
+- 📦 **Boost Subscriptions** - Only 27% of customers are subscribers. Focus on subscription growth.
 - 🧥 **Improve Outerwear** - Outerwear was the lowest-performing category in revenue and sales.
 - 👕 **Product Positioning** - Promote Clothing, the strongest product category.
 - 👥 **Targeted Marketing** - Focus on Young Adults, the highest-revenue age group.
@@ -225,36 +233,25 @@ Customer-Behaviour-Analysis/
 
 ## 🗄️ SQL Insights
 
-The SQL analysis identified the following business insights:
-
 1. 💸 **Discounts** - Discount users made high-value purchases.
-
 2. 🧢 **Discount Usage** - Hats had the highest discount usage rate.
-
 3. ⭐ **Product Ratings** - Gloves had the highest average rating.
-
 4. 🏆 **Product Analysis** - Identified the top three products in each category.
-
 5. 👥 **Revenue by Gender** - Male customers generated more revenue than female customers.
-
 6. 📊 **Age Groups** - Young Adults had the highest revenue.
-
 7. 🚚 **Shipping** - Express-shipping customers spent slightly more on average than standard-shipping customers.
-
 8. 📦 **Subscriptions** - Non-subscribers generated more revenue than subscribers.
-
 9. 🔄 **Repeat Purchases** - Subscribers had a higher repeat-purchase rate than non-subscribers (90.98% vs. 88.44%).
-
 10. 🤝 **Customer Segments** - Most customers were in the Loyal group.
 
 ---
 
 ## Conclusion
 
-This project demonstrates a complete customer behavior analysis workflow integrating **Python, SQL, and Power BI** to transform raw transactional data into actionable business insights.
+This project demonstrates a customer behavior analysis workflow integrating **Python, SQL, and Power BI** to transform raw transactional data into actionable business insights.
 
-The analysis identified important patterns in customer spending, discount usage, product ratings, revenue contribution, shipping preferences, subscription behavior, and repeat purchases.
+The analysis identified patterns in customer spending, discount usage, product ratings, revenue contribution, shipping preferences, subscription behavior, and repeat purchases.
 
-The findings also highlighted opportunities to improve subscription adoption, strengthen customer retention, promote stronger product categories, and develop targeted marketing strategies.
+**An important part of the project was validating data consistency between SQL and Power BI**, helping ensure that the dashboard was based on verified record counts.
 
 Overall, the project demonstrates how data analytics can help businesses understand customer behavior and make informed, data-driven decisions.
