@@ -8,7 +8,7 @@
 ## 📑 Table of Contents
 
 - 🛍️ [Project Overview](#project-overview)
-- 📂 [Repository Quick Access](#repository-quick-access)
+- ⚡ [Repository Quick Access](#repository-quick-access)
 - 📄 [Business Problem Statement](#business-problem-statement)
 - 🐍 [Python Analysis](#python-analysis)
 - 🔍 [Data Validation](#data-validation)
@@ -49,9 +49,9 @@ The project also examines customer spending, subscription behavior, product perf
 
 ---
 
-## 📂 Repository Quick Access
+## ⚡ Repository Quick Access
 
-Access the project files directly from the links below.
+Access the project files directly from the links below without searching through the repository manually.
 
 ### 📄 Business Documentation
 
