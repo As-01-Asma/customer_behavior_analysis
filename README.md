@@ -31,11 +31,11 @@
 - 🐍 [Python Analysis](#python-analysis)
 - 🔍 [Data Validation](#data-validation)
 - 🖼️ [Project Images](#project-images)
+- 🏗️ [Project Architecture](#project-architecture)
 - 📊 [Power BI Dashboard](#power-bi-dashboard)
 - 🗄️ [SQL Analysis](#sql-analysis)
 - 📁 [Dataset Description](#dataset-description)
 - 🧩 [Model View](#model-view)
-- 🏗️ [Project Architecture](#project-architecture)
 - 🔎 [Key Analysis Areas](#key-analysis-areas)
 - 🛠️ [Tools & Technologies](#tools--technologies)
 - 🔄 [Project Workflow](#project-workflow)
@@ -125,7 +125,29 @@ This validation step helped verify the accuracy of the data used for dashboard r
 
 ## 🖼️ Project Images
 
-This project includes architecture, data model, and dashboard visuals. Each visual is displayed in its respective dedicated section below to avoid duplication.
+The project architecture, data model, and dashboard visuals are displayed in their respective sections below.
+
+---
+
+## 🏗️ Project Architecture
+
+The following architecture illustrates the complete analytical workflow, from raw customer data to business insights and recommendations.
+
+![Project Architecture](project_architecture.png)
+
+### Project Workflow Architecture
+
+```text
+Raw CSV Data
+      ↓
+Python (Data Cleaning & EDA)
+      ↓
+PostgreSQL (Business Queries & Segmentation)
+      ↓
+Power BI (Dashboard & Visualization)
+      ↓
+Business Insights & Recommendations
+```
 
 ---
 
@@ -192,9 +214,9 @@ The analysis includes:
 
 ## 🧩 Model View
 
-![Model View](model_view.png)
-
 The model consists of a single main table named **`public customer`**.
+
+![Model View](model_view.png)
 
 ### Fields in `public customer`
 
@@ -207,24 +229,6 @@ The model consists of a single main table named **`public customer`**.
 - **Color** – Product color
 - **discount_applied** – Indicates if discount was used
 - **Frequency of Purchases** – Purchase frequency indicator
-
----
-
-## 🏗️ Project Architecture
-
-![Project Architecture](project_architecture.png)
-
-```text
-Raw CSV Data
-      ↓
-Python (Data Cleaning & EDA)
-      ↓
-PostgreSQL (Business Queries & Segmentation)
-      ↓
-Power BI (Dashboard & Visualization)
-      ↓
-Business Insights & Recommendations
-```
 
 ---
 
