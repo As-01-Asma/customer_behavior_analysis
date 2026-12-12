@@ -28,14 +28,15 @@
 
 | Resource | File |
 |---|---|
-| 📄 Customer Dataset | [CSV Dataset](customer_shopping_behavior.csv) |
+| 📄 Original Customer Dataset | [CSV Dataset](customer_shopping_behavior.csv) |
 | 📊 Excel Dataset | [Excel Dataset](customer_shopping_behavior.xls) |
+| 🧹 Cleaned Customer Dataset | [Cleaned CSV Dataset](Cleaned_Customer_Shopping_Behavior.Csv) |
 
 ### 🐍 5. Python & SQL Analysis
 
 | Resource | File |
 |---|---|
-| 🐍 Python Analysis | [Jupyter Notebook](Customer_Shopping_Behavior_Analysis.ipynb) |
+| 🐍 Python Data Cleaning | [Jupyter Notebook](Customer_Data_Cleaning_Using_Pandas.ipynb) |
 | 🗄️ SQL Business Analysis | [SQL Queries](customer_behavior_queries.sql) |
 
 ### 📊 6. Power BI Dashboard
@@ -100,7 +101,7 @@ The project examines customer spending, subscription behavior, product performan
 - 👥 **Non-Subscriber Customers:** 73%
 - 📦 **Subscriber Customers:** 27%
 
-**🛠️ Technologies:** Python, SQL, pgAdmin, and Power BI.
+**🛠️ Technologies:** Python, Pandas, SQL, pgAdmin, and Power BI.
 
 ---
 
@@ -138,6 +139,8 @@ The project follows a structured data analytics workflow, starting with raw cust
        ↓
 🐍 Python (Data Cleaning & EDA)
        ↓
+📄 Cleaned Customer Dataset (CSV)
+       ↓
 🗄️ pgAdmin (SQL Business Queries & Segmentation)
        ↓
 📊 Power BI (Dashboard & Visualization)
@@ -151,13 +154,20 @@ The project follows a structured data analytics workflow, starting with raw cust
 
 **📂 Dataset Files:**
 
-- 📄 [Customer Shopping Behavior CSV](customer_shopping_behavior.csv)
+- 📄 [Original Customer Shopping Behavior CSV](customer_shopping_behavior.csv)
 - 📊 [Customer Shopping Behavior Excel](customer_shopping_behavior.xls)
+- 🧹 [Cleaned Customer Shopping Behavior CSV](Cleaned_Customer_Shopping_Behavior.Csv)
 
 ### 📊 Dataset Overview
 
 - **Total Records:** 3,900
 - **Total Columns:** 18
+
+The original dataset is used as the input for Python data cleaning. After cleaning and transformation, the prepared dataset is exported as a separate CSV file.
+
+**Cleaned Dataset:** `Cleaned_Customer_Shopping_Behavior.Csv`
+
+This cleaned dataset is used as the reference dataset for SQL business analysis.
 
 ### 📝 Key Attributes
 
@@ -192,19 +202,28 @@ The project uses a single main table named **`public customer`** for the custome
 
 ## 🐍 Python Analysis
 
-**📓 Notebook:** [Customer_Shopping_Behavior_Analysis.ipynb](Customer_Shopping_Behavior_Analysis.ipynb)
+**📓 Notebook:** [Customer_Data_Cleaning_Using_Pandas.ipynb](Customer_Data_Cleaning_Using_Pandas.ipynb)
 
-Python was used for data inspection, cleaning, transformation, and exploratory data analysis.
+Python and Pandas are used to inspect, clean, and transform the original customer shopping dataset before SQL analysis.
 
 ### 🔧 Key Activities
 
 - 🔍 Data inspection and understanding
-- 🧹 Handling missing values
+- 🧹 Identifying and handling missing values
 - 🔄 Checking duplicate records
-- 🛠️ Data cleaning and transformation
-- 👥 Creating useful customer categories
-- 📊 Exploratory data analysis
-- 📁 Preparing data for SQL analysis
+- 🛠️ Renaming columns into a consistent format
+- 📊 Cleaning and transforming customer data
+- 👥 Creating useful customer age groups
+- 🔢 Converting purchase frequency into estimated days
+- 🔎 Comparing discount and promotional code information
+- ✂️ Removing redundant columns
+- 📁 Exporting the cleaned dataset as a CSV file
+
+### 📄 Cleaned Dataset Output
+
+`Cleaned_Customer_Shopping_Behavior.Csv`
+
+The cleaned CSV file is used as the reference for SQL business analysis, ensuring that SQL queries are performed on the prepared dataset rather than the original raw data.
 
 ---
 
@@ -213,6 +232,8 @@ Python was used for data inspection, cleaning, transformation, and exploratory d
 **📂 SQL File:** [customer_behavior_queries.sql](customer_behavior_queries.sql)
 
 SQL was used through pgAdmin to perform business analysis and identify customer and product trends.
+
+The cleaned CSV dataset is imported into the database and used as the reference for writing and executing SQL queries.
 
 ### 🔎 Analysis Performed
 
@@ -306,33 +327,72 @@ This validation step helped verify the data used for dashboard reporting and bus
 | 🗄️ SQL | Business queries and customer segmentation |
 | 🔍 pgAdmin | SQL query execution and database management |
 | 📊 Power BI | Data visualization and dashboard reporting |
-| 📓 Jupyter Notebook | Python analysis environment |
+| 📓 Jupyter Notebook | Python data cleaning environment |
 
 ---
 
 ## 🔄 Project Workflow
 
-1. 📥 Data collection
-2. 🏗️ Understanding the project architecture and data model
-3. 🧹 Data cleaning using Python
-4. 🔎 Exploratory data analysis
-5. 🗄️ SQL-based business analysis using pgAdmin
-6. 📊 Dashboard development in Power BI
-7. 📄 Project presentation
-8. 🔍 Data validation and cross-verification
-9. 💡 Business recommendations
+1. 📥 Collect and load the original customer shopping dataset.
+2. 🔍 Inspect the dataset and understand its structure.
+3. 🧹 Clean missing values and transform the data using Python and Pandas.
+4. 👥 Create additional customer categories and useful features.
+5. 📄 Export the cleaned dataset as `Cleaned_Customer_Shopping_Behavior.Csv`.
+6. 🗄️ Import the cleaned CSV dataset into the database using pgAdmin.
+7. 🔎 Perform SQL-based business analysis using the cleaned data.
+8. 📊 Develop an interactive dashboard in Power BI.
+9. 📄 Prepare the project presentation.
+10. 🔍 Validate data consistency between SQL and Power BI.
+11. 💡 Present business insights and recommendations.
 
 ---
 
 ## ▶️ How to Run
 
-1. 📥 Clone the repository.
-2. 📦 Install the required Python libraries, such as `pandas`.
-3. 📓 Open and run `Customer_Shopping_Behavior_Analysis.ipynb`.
-4. 🗄️ Import the dataset into your database and connect using pgAdmin.
-5. 🔎 Execute the SQL analysis queries in pgAdmin.
-6. ✅ Execute the data validation queries.
-7. 📊 Open `Customer_Behavior_Dash Board.pbix` in Power BI Desktop.
+### 1. Clone the Repository
+
+```bash
+git clone <your-github-repository-url>
+```
+
+### 2. Install Required Python Libraries
+
+```bash
+pip install pandas
+```
+
+### 3. Run Python Data Cleaning
+
+Open the Jupyter Notebook:
+
+`Customer_Data_Cleaning_Using_Pandas.ipynb`
+
+Run the notebook cells in order to inspect, clean, and transform the original customer shopping dataset.
+
+The notebook generates the following cleaned dataset:
+
+`Cleaned_Customer_Shopping_Behavior.Csv`
+
+### 4. Import the Cleaned Dataset
+
+Import `Cleaned_Customer_Shopping_Behavior.Csv` into your database using pgAdmin.
+
+Use this cleaned dataset as the reference for SQL analysis.
+
+### 5. Execute SQL Queries
+
+Open and execute the following SQL files using pgAdmin:
+
+- `customer_behavior_queries.sql`
+- `customer_data_validation_queries.sql`
+
+### 6. Open the Power BI Dashboard
+
+Open:
+
+`Customer_Behavior_Dash Board.pbix`
+
+Refresh the data if required to view the dashboard.
 
 ---
 
@@ -382,7 +442,9 @@ This validation step helped verify the data used for dashboard reporting and bus
 
 ## ✅ Conclusion
 
-This project demonstrates a customer behavior analysis workflow integrating **Python, SQL, and Power BI** to transform raw transactional data into actionable business insights.
+This project demonstrates a customer behavior analysis workflow integrating **Python, Pandas, SQL, and Power BI** to transform raw transactional data into actionable business insights.
+
+The analysis begins with cleaning and preparing the original dataset using Python and Pandas. The cleaned dataset is then used as the reference for SQL business analysis and validation. Finally, Power BI is used to visualize the findings and communicate meaningful business insights.
 
 The analysis identified patterns in customer spending, discount usage, product ratings, revenue contribution, shipping preferences, subscription behavior, and repeat purchases.
 
@@ -396,4 +458,4 @@ Overall, the project demonstrates how data analytics can help businesses underst
 
 **📌 Project Category:** Customer Behavior Analytics
 
-**🎯 Focus Areas:** Python | SQL | pgAdmin | Power BI | Data Analysis | Business Insights
+**🎯 Focus Areas:** Python | Pandas | SQL | pgAdmin | Power BI | Data Cleaning | Customer Analytics | Business Insights
