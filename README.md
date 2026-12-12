@@ -11,7 +11,7 @@
 |---|---|
 | 📖 Project README | [README.md](README.md) |
 
-### 🏗️ 2. Technical Documentation & Project Visuals
+### 🏗️ 2. Project Architecture & Data Model
 
 | Resource | File |
 |---|---|
@@ -25,33 +25,33 @@
 | 📋 Business Problem | [Business Problem Document](<Business Problem Document.pdf>) |
 | 📑 Project Presentation | [Customer Shopping Behavior Analysis PDF](<Customer-Shopping-Behavior-Analysis .pdf>) |
 
-### 🔍 4. Project Validation Report
-
-| Resource | File |
-|---|---|
-| 📑 Validation Report | [Customer Shopping Behavior Validation Report](Customer_Shopping_Behavior_Validation_Report.pdf) |
-| 🗄️ SQL Validation Queries | [Data Validation SQL](customer_data_validation_queries.sql) |
-
-### 📁 5. Dataset
+### 📁 4. Dataset
 
 | Resource | File |
 |---|---|
 | 📄 Customer Dataset | [CSV Dataset](customer_shopping_behavior.csv) |
 | 📊 Excel Dataset | [Excel Dataset](customer_shopping_behavior.xls) |
 
-### 🐍 6. Python & SQL Analysis
+### 🐍 5. Python & SQL Analysis
 
 | Resource | File |
 |---|---|
 | 🐍 Python Analysis | [Jupyter Notebook](Customer_Shopping_Behavior_Analysis.ipynb) |
 | 🗄️ SQL Business Analysis | [SQL Queries](customer_behavior_queries.sql) |
 
-### 📊 7. Power BI Dashboard
+### 📊 6. Power BI Dashboard
 
 | Resource | File |
 |---|---|
 | 🖼️ Dashboard Preview | [View Dashboard Image](customer_behaviour_dashboard.png) |
 | 📊 Interactive Dashboard | [Power BI PBIX File](<Customer_Behavior_Dash Board.pbix>) |
+
+### 🔍 7. Project Validation Report
+
+| Resource | File |
+|---|---|
+| 📑 Validation Report | [Customer Shopping Behavior Validation Report](Customer_Shopping_Behavior_Validation_Report.pdf) |
+| 🗄️ SQL Validation Queries | [Data Validation SQL](customer_data_validation_queries.sql) |
 
 ---
 
@@ -95,7 +95,7 @@ The project examines customer spending, subscription behavior, product performan
 - 👥 **Non-Subscriber Customers:** 73%
 - 📦 **Subscriber Customers:** 27%
 
-**🛠️ Technologies:** Python, SQL (PostgreSQL), and Power BI.
+**🛠️ Technologies:** Python, SQL, pgAdmin, and Power BI.
 
 ---
 
@@ -174,7 +174,7 @@ The following architecture illustrates the analytical workflow, from raw custome
        ↓
 🐍 Python (Data Cleaning & EDA)
        ↓
-🗄️ pgAdmin (Business Queries & Segmentation)
+🗄️ pgAdmin (SQL Business Queries & Segmentation)
        ↓
 📊 Power BI (Dashboard & Visualization)
        ↓
@@ -294,7 +294,7 @@ The model consists of a single main table named **`public customer`**.
 | 🐍 Python | Data cleaning, transformation, and exploratory analysis |
 | 🐼 Pandas | Data manipulation and analysis |
 | 🗄️ SQL | Business queries and customer segmentation |
-| 🔍 pgAdmin | SQL query execution and data validation |
+| 🔍 pgAdmin | SQL query execution and database management |
 | 📊 Power BI | Data visualization and dashboard reporting |
 | 📓 Jupyter Notebook | Python analysis environment |
 
