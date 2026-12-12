@@ -5,48 +5,53 @@
 
 ## ⚡ Repository Quick Access
 
-### 📄 1. Project Documentation
+### 📌 1. Repository Documentation
 
 | Resource | File |
 |---|---|
-| 📋 Business Problem | [Business Problem Document](<Business Problem Document.pdf>) |
-| 📑 Project Documentation | [Customer Shopping Behavior Analysis PDF](<Customer-Shopping-Behavior-Analysis .pdf>) |
+| 📖 Project README | [README.md](README.md) |
 
-### 📊 2. Power BI Dashboard
-
-| Resource | File |
-|---|---|
-| 🖼️ Dashboard Preview | [View Dashboard Image](customer_behaviour_dashboard.png) |
-| 📊 Interactive Dashboard | [Power BI PBIX File](<Customer_Behavior_Dash Board.pbix>) |
-
-### 🐍 3. Python & SQL Analysis
-
-| Resource | File |
-|---|---|
-| 🐍 Python Analysis | [Jupyter Notebook](Customer_Shopping_Behavior_Analysis.ipynb) |
-| 🗄️ SQL Business Analysis | [SQL Queries](customer_behavior_queries.sql) |
-
-### 📁 4. Dataset & Data Validation
-
-| Resource | File |
-|---|---|
-| 📄 Customer Dataset | [CSV Dataset](customer_shopping_behavior.csv) |
-| 📊 Excel Dataset | [Excel Dataset](customer_shopping_behavior.xls) |
-| 🔍 SQL Validation Queries | [Data Validation SQL](customer_data_validation_queries.sql) |
-| 📑 Validation Report | [Validation Report PDF](Customer_Shopping_Behavior_Validation_Report.pdf) |
-
-### 🏗️ 5. Technical Documentation & Project Visuals
+### 🏗️ 2. Technical Documentation & Project Visuals
 
 | Resource | File |
 |---|---|
 | 🏗️ Project Architecture | [Architecture Diagram](project_architecture.png) |
 | 🧩 Data Model | [Model View](model_view.png) |
 
-### 📌 6. Repository Documentation
+### 📄 3. Project Presentation
 
 | Resource | File |
 |---|---|
-| 📖 Project README | [README.md](README.md) |
+| 📋 Business Problem | [Business Problem Document](<Business Problem Document.pdf>) |
+| 📑 Project Presentation | [Customer Shopping Behavior Analysis PDF](<Customer-Shopping-Behavior-Analysis .pdf>) |
+
+### 🔍 4. Project Validation Report
+
+| Resource | File |
+|---|---|
+| 📑 Validation Report | [Customer Shopping Behavior Validation Report](Customer_Shopping_Behavior_Validation_Report.pdf) |
+| 🗄️ SQL Validation Queries | [Data Validation SQL](customer_data_validation_queries.sql) |
+
+### 📁 5. Dataset
+
+| Resource | File |
+|---|---|
+| 📄 Customer Dataset | [CSV Dataset](customer_shopping_behavior.csv) |
+| 📊 Excel Dataset | [Excel Dataset](customer_shopping_behavior.xls) |
+
+### 🐍 6. Python & SQL Analysis
+
+| Resource | File |
+|---|---|
+| 🐍 Python Analysis | [Jupyter Notebook](Customer_Shopping_Behavior_Analysis.ipynb) |
+| 🗄️ SQL Business Analysis | [SQL Queries](customer_behavior_queries.sql) |
+
+### 📊 7. Power BI Dashboard
+
+| Resource | File |
+|---|---|
+| 🖼️ Dashboard Preview | [View Dashboard Image](customer_behaviour_dashboard.png) |
+| 📊 Interactive Dashboard | [Power BI PBIX File](<Customer_Behavior_Dash Board.pbix>) |
 
 ---
 
@@ -169,8 +174,214 @@ The following architecture illustrates the analytical workflow, from raw custome
        ↓
 🐍 Python (Data Cleaning & EDA)
        ↓
-🗄️ PostgreSQL (Business Queries & Segmentation)
+🗄️ pgAdmin (Business Queries & Segmentation)
        ↓
 📊 Power BI (Dashboard & Visualization)
        ↓
 💡 Business Insights & Recommendations
+```
+
+---
+
+## 📊 Power BI Dashboard
+
+**📂 Power BI File:** [Customer_Behavior_Dash Board.pbix](<Customer_Behavior_Dash Board.pbix>)
+
+![📊 Customer Behaviour Dashboard](customer_behaviour_dashboard.png)
+
+The dashboard visualizes customer trends, revenue insights, discount impact, and customer segmentation.
+
+### 📌 Dashboard Highlights
+
+- 📈 Key Performance Indicators (KPIs)
+- 👥 Customer segmentation
+- 💵 Revenue trends
+- 💸 Discount effectiveness
+- 🚚 Shipping distribution
+
+---
+
+## 🗄️ SQL Analysis
+
+**📂 SQL File:** [customer_behavior_queries.sql](customer_behavior_queries.sql)
+
+SQL was used through pgAdmin to perform business analysis and identify customer and product trends.
+
+### 🔎 Analysis Performed
+
+- 💸 Discount usage analysis
+- ⭐ Product rating analysis
+- 🏆 Top-performing products
+- 👥 Revenue by gender
+- 📊 Revenue by age group
+- 🚚 Shipping preference analysis
+- 📦 Subscription analysis
+- 🔄 Repeat-purchase analysis
+- 👥 Customer segmentation
+
+---
+
+## 📁 Dataset Description
+
+**📂 Dataset Files:**
+
+- 📄 [Customer Shopping Behavior CSV](customer_shopping_behavior.csv)
+- 📊 [Customer Shopping Behavior Excel](customer_shopping_behavior.xls)
+
+### 📊 Dataset Overview
+
+- **Total Records:** 3,900
+- **Total Columns:** 18
+
+### 📝 Key Attributes
+
+- 👤 Customer demographics (Age, Gender, Location, Subscription Status)
+- 🛒 Purchase details (Item Purchased, Category, Purchase Amount, Season, Size, Color)
+- 💸 Discount indicators
+- ⭐ Customer ratings and reviews
+- 🔄 Purchase frequency
+- 🚚 Shipping preferences
+
+---
+
+## 🧩 Model View
+
+The model consists of a single main table named **`public customer`**.
+
+![🧩 Model View](model_view.png)
+
+### 🗂️ Fields in `public customer`
+
+- **customer_id** – Unique customer identifier
+- **Age Category Clean** – Cleaned age classification
+- **age_group** – Grouped age segments
+- **gender** – Customer gender
+- **category** – Product category
+- **item_purchased** – Purchased item
+- **Color** – Product color
+- **discount_applied** – Indicates if a discount was used
+- **Frequency of Purchases** – Purchase frequency indicator
+
+---
+
+## 🔎 Key Analysis Areas
+
+- 🛍️ Customer buying behavior
+- 🔄 Repeat vs. one-time buyers
+- 💸 Impact of discounts
+- ⭐ Rating influence on purchases
+- 🌦️ Seasonal demand trends
+- 📦 Subscription behavior
+- 👥 Customer segmentation by age group and purchasing patterns
+- 🚚 Shipping preference and spending analysis
+- 🏷️ Product and category performance
+- 💵 Revenue analysis by customer demographics
+
+### 💡 Key Business Findings
+
+- 💵 **Average Order Value:** $59.76
+- ⭐ **Average Customer Rating:** 3.75/5
+- 📦 **Subscription Distribution:** 73% non-subscribers and 27% subscribers.
+- 👥 **Customer Segmentation:** Analyzed customers by purchase category, age group, and shipping preference.
+- 🔄 **Repeat Purchases:** Subscribers showed a higher repeat-purchase rate than non-subscribers.
+
+---
+
+## 🛠️ Tools & Technologies
+
+| Tool / Technology | Purpose |
+|---|---|
+| 🐍 Python | Data cleaning, transformation, and exploratory analysis |
+| 🐼 Pandas | Data manipulation and analysis |
+| 🗄️ SQL | Business queries and customer segmentation |
+| 🔍 pgAdmin | SQL query execution and data validation |
+| 📊 Power BI | Data visualization and dashboard reporting |
+| 📓 Jupyter Notebook | Python analysis environment |
+
+---
+
+## 🔄 Project Workflow
+
+1. 📥 Data collection
+2. 🧹 Data cleaning using Python
+3. 🔎 Exploratory data analysis
+4. 🗄️ SQL-based business analysis using pgAdmin
+5. 📊 Dashboard development in Power BI
+6. 🔍 Data validation and cross-verification
+7. 💡 Business recommendations
+
+---
+
+## ▶️ How to Run
+
+1. 📥 Clone the repository.
+2. 📦 Install the required Python libraries, such as `pandas`.
+3. 📓 Open and run `Customer_Shopping_Behavior_Analysis.ipynb`.
+4. 🗄️ Import the dataset into your PostgreSQL database and connect using pgAdmin.
+5. 🔎 Execute the SQL analysis queries in pgAdmin.
+6. ✅ Execute the data validation queries.
+7. 📊 Open `Customer_Behavior_Dash Board.pbix` in Power BI Desktop.
+
+---
+
+## 💼 Business Value
+
+- 🎯 Improves customer targeting
+- 📈 Optimizes marketing strategies
+- 💖 Supports customer retention
+- 💵 Enables data-driven pricing decisions
+- 🔎 Identifies high-revenue customer groups and purchasing patterns
+- 📦 Highlights subscription opportunities and repeat-purchase behavior
+- ✅ Emphasizes data reliability through SQL validation and Power BI cross-verification
+
+---
+
+## 💡 Business Recommendations
+
+- 🎯 **Target High-Value Customers:** Focus on customer groups with higher revenue contribution, particularly Young Adults.
+- 💸 **Use Strategic Discount Campaigns:** Review discount usage patterns to improve promotional strategies.
+- 🔄 **Encourage Repeat Purchases:** Use loyalty initiatives to strengthen customer engagement.
+- 🚚 **Optimize Logistics Strategy:** Review shipping preferences and customer spending patterns.
+- 📊 **Leverage Analytics for Growth:** Use customer and product insights to support business decisions.
+
+### 📌 Recommendations Based on Analysis
+
+- 📦 **Boost Subscriptions:** Only 27% of customers are subscribers. Focus on subscription growth.
+- 🧥 **Improve Outerwear:** Outerwear was the lowest-performing category in revenue and sales.
+- 👕 **Product Positioning:** Promote Clothing, the strongest product category.
+- 👥 **Targeted Marketing:** Focus on Young Adults, the highest-revenue age group.
+
+---
+
+## 🗄️ SQL Insights
+
+1. 💸 **Discounts:** Discount users made high-value purchases.
+2. 🧢 **Discount Usage:** Hats had the highest discount usage rate.
+3. ⭐ **Product Ratings:** Gloves had the highest average rating.
+4. 🏆 **Product Analysis:** Identified the top three products in each category.
+5. 👥 **Revenue by Gender:** Male customers generated more revenue than female customers.
+6. 📊 **Age Groups:** Young Adults had the highest revenue.
+7. 🚚 **Shipping:** Express-shipping customers spent slightly more on average than standard-shipping customers.
+8. 📦 **Subscriptions:** Non-subscribers generated more revenue than subscribers.
+9. 🔄 **Repeat Purchases:** Subscribers had a higher repeat-purchase rate than non-subscribers (90.98% vs. 88.44%).
+10. 🤝 **Customer Segments:** Most customers were in the Loyal group.
+
+---
+
+## ✅ Conclusion
+
+This project demonstrates a customer behavior analysis workflow integrating **Python, SQL, and Power BI** to transform raw transactional data into actionable business insights.
+
+The analysis identified patterns in customer spending, discount usage, product ratings, revenue contribution, shipping preferences, subscription behavior, and repeat purchases.
+
+An important part of the project was validating data consistency between SQL and Power BI, helping ensure that the dashboard was based on verified record counts.
+
+Overall, the project demonstrates how data analytics can help businesses understand customer behavior and make informed, data-driven decisions.
+
+---
+
+### 👩‍💻 About This Project
+
+**📌 Project Category:** Customer Behavior Analytics
+
+**🎯 Focus Areas:** Python | SQL | Power BI | Data Analysis | Business Insights
