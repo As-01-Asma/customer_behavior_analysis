@@ -11,19 +11,18 @@
 |---|---|
 | 📖 Project README | [README.md](README.md) |
 
-### 🏗️ 2. Project Architecture & Data Model
+### 📋 2. Business Problem
+
+| Resource | File |
+|---|---|
+| 📋 Business Problem Document | [Business Problem Document](<Business Problem Document.pdf>) |
+
+### 🏗️ 3. Project Architecture & Data Model
 
 | Resource | File |
 |---|---|
 | 🏗️ Project Architecture | [Architecture Diagram](project_architecture.png) |
 | 🧩 Data Model | [Model View](model_view.png) |
-
-### 📄 3. Project Presentation
-
-| Resource | File |
-|---|---|
-| 📋 Business Problem | [Business Problem Document](<Business Problem Document.pdf>) |
-| 📑 Project Presentation | [Customer Shopping Behavior Analysis PDF](<Customer-Shopping-Behavior-Analysis .pdf>) |
 
 ### 📁 4. Dataset
 
@@ -46,7 +45,13 @@
 | 🖼️ Dashboard Preview | [View Dashboard Image](customer_behaviour_dashboard.png) |
 | 📊 Interactive Dashboard | [Power BI PBIX File](<Customer_Behavior_Dash Board.pbix>) |
 
-### 🔍 7. Project Validation Report
+### 📄 7. Project Presentation
+
+| Resource | File |
+|---|---|
+| 📑 Project Presentation | [Customer Shopping Behavior Analysis PDF](<Customer-Shopping-Behavior-Analysis .pdf>) |
+
+### 🔍 8. Project Validation Report
 
 | Resource | File |
 |---|---|
@@ -59,14 +64,14 @@
 
 - 🛍️ [Project Overview](#project-overview)
 - 📋 [Business Problem Statement](#business-problem-statement)
-- 🐍 [Python Analysis](#python-analysis)
-- 🔍 [Data Validation](#data-validation)
-- 🖼️ [Project Images](#project-images)
 - 🏗️ [Project Architecture](#project-architecture)
-- 📊 [Power BI Dashboard](#power-bi-dashboard)
-- 🗄️ [SQL Analysis](#sql-analysis)
 - 📁 [Dataset Description](#dataset-description)
 - 🧩 [Model View](#model-view)
+- 🐍 [Python Analysis](#python-analysis)
+- 🗄️ [SQL Analysis](#sql-analysis)
+- 📊 [Power BI Dashboard](#power-bi-dashboard)
+- 📄 [Project Presentation](#project-presentation)
+- 🔍 [Data Validation](#data-validation)
 - 🔎 [Key Analysis Areas](#key-analysis-areas)
 - 🛠️ [Tools & Technologies](#tools--technologies)
 - 🔄 [Project Workflow](#project-workflow)
@@ -101,7 +106,9 @@ The project examines customer spending, subscription behavior, product performan
 
 ## 📋 Business Problem Statement
 
-The project focuses on understanding customer purchasing behavior and identifying factors that influence retail sales and customer engagement.
+Retail businesses collect large amounts of customer transaction data, but understanding customer purchasing behavior and identifying meaningful patterns can be challenging.
+
+This project analyzes customer shopping data to understand how customers make purchasing decisions, how discounts relate to spending, which products and categories perform well, and how customer demographics and subscription status influence purchasing behavior.
 
 ### 🎯 Business Questions
 
@@ -114,60 +121,17 @@ The project focuses on understanding customer purchasing behavior and identifyin
 - 👥 Which demographic groups contribute more revenue?
 - 🚚 How do shipping preferences relate to customer spending?
 
-**🎯 Objective:** Convert transactional data into actionable insights that support better business decisions.
-
----
-
-## 🐍 Python Analysis
-
-**📓 Notebook:** [Customer_Shopping_Behavior_Analysis.ipynb](Customer_Shopping_Behavior_Analysis.ipynb)
-
-Python was used for data cleaning, transformation, and exploratory data analysis.
-
-### 🔧 Key Activities
-
-- 🔍 Data inspection and understanding
-- 🧹 Handling missing values
-- 🔄 Checking duplicate records
-- 🛠️ Data cleaning and transformation
-- 👥 Creating useful customer categories
-- 📊 Exploratory data analysis
-- 📁 Preparing data for SQL analysis
-
----
-
-## 🔍 Data Validation
-
-Data accuracy and consistency were checked by comparing SQL query results with Power BI dashboard data.
-
-### ✅ Validation Activities
-
-- 🗄️ **SQL Record Count:** Used `COUNT(*)` to verify the total number of records in the SQL table.
-- 📊 **Power BI Cross-Check:** Compared the SQL record count with the total displayed in the Power BI Matrix visual.
-- 🔍 **Consistency Check:** Used this comparison to check that the data represented in Power BI was consistent with the SQL table.
-
-### 📂 Validation Files
-
-- 📑 [Customer Shopping Behavior Validation Report](Customer_Shopping_Behavior_Validation_Report.pdf)
-- 🗄️ [Data Validation SQL Queries](customer_data_validation_queries.sql)
-
-This validation step helped verify the data used for dashboard reporting and business analysis.
-
----
-
-## 🖼️ Project Images
-
-The project architecture, data model, and dashboard visuals are displayed in their respective sections below.
+**🎯 Objective:** Transform raw customer transaction data into meaningful insights and actionable recommendations that support better business decisions.
 
 ---
 
 ## 🏗️ Project Architecture
 
-The following architecture illustrates the analytical workflow, from raw customer data to business insights and recommendations.
+The project follows a structured data analytics workflow, starting with raw customer data and progressing through data cleaning, SQL analysis, and Power BI visualization to generate business insights.
 
 ![🏗️ Project Architecture](project_architecture.png)
 
-### 🔄 Project Workflow Architecture
+### 🔄 Project Architecture Flow
 
 ```text
 📁 Raw CSV Data
@@ -180,44 +144,6 @@ The following architecture illustrates the analytical workflow, from raw custome
        ↓
 💡 Business Insights & Recommendations
 ```
-
----
-
-## 📊 Power BI Dashboard
-
-**📂 Power BI File:** [Customer_Behavior_Dash Board.pbix](<Customer_Behavior_Dash Board.pbix>)
-
-![📊 Customer Behaviour Dashboard](customer_behaviour_dashboard.png)
-
-The dashboard visualizes customer trends, revenue insights, discount impact, and customer segmentation.
-
-### 📌 Dashboard Highlights
-
-- 📈 Key Performance Indicators (KPIs)
-- 👥 Customer segmentation
-- 💵 Revenue trends
-- 💸 Discount effectiveness
-- 🚚 Shipping distribution
-
----
-
-## 🗄️ SQL Analysis
-
-**📂 SQL File:** [customer_behavior_queries.sql](customer_behavior_queries.sql)
-
-SQL was used through pgAdmin to perform business analysis and identify customer and product trends.
-
-### 🔎 Analysis Performed
-
-- 💸 Discount usage analysis
-- ⭐ Product rating analysis
-- 🏆 Top-performing products
-- 👥 Revenue by gender
-- 📊 Revenue by age group
-- 🚚 Shipping preference analysis
-- 📦 Subscription analysis
-- 🔄 Repeat-purchase analysis
-- 👥 Customer segmentation
 
 ---
 
@@ -246,7 +172,7 @@ SQL was used through pgAdmin to perform business analysis and identify customer 
 
 ## 🧩 Model View
 
-The model consists of a single main table named **`public customer`**.
+The project uses a single main table named **`public customer`** for the customer shopping behavior analysis.
 
 ![🧩 Model View](model_view.png)
 
@@ -259,8 +185,92 @@ The model consists of a single main table named **`public customer`**.
 - **category** – Product category
 - **item_purchased** – Purchased item
 - **Color** – Product color
-- **discount_applied** – Indicates if a discount was used
+- **discount_applied** – Indicates whether a discount was used
 - **Frequency of Purchases** – Purchase frequency indicator
+
+---
+
+## 🐍 Python Analysis
+
+**📓 Notebook:** [Customer_Shopping_Behavior_Analysis.ipynb](Customer_Shopping_Behavior_Analysis.ipynb)
+
+Python was used for data inspection, cleaning, transformation, and exploratory data analysis.
+
+### 🔧 Key Activities
+
+- 🔍 Data inspection and understanding
+- 🧹 Handling missing values
+- 🔄 Checking duplicate records
+- 🛠️ Data cleaning and transformation
+- 👥 Creating useful customer categories
+- 📊 Exploratory data analysis
+- 📁 Preparing data for SQL analysis
+
+---
+
+## 🗄️ SQL Analysis
+
+**📂 SQL File:** [customer_behavior_queries.sql](customer_behavior_queries.sql)
+
+SQL was used through pgAdmin to perform business analysis and identify customer and product trends.
+
+### 🔎 Analysis Performed
+
+- 💸 Discount usage analysis
+- ⭐ Product rating analysis
+- 🏆 Top-performing products
+- 👥 Revenue by gender
+- 📊 Revenue by age group
+- 🚚 Shipping preference analysis
+- 📦 Subscription analysis
+- 🔄 Repeat-purchase analysis
+- 👥 Customer segmentation
+
+---
+
+## 📊 Power BI Dashboard
+
+**📂 Power BI File:** [Customer_Behavior_Dash Board.pbix](<Customer_Behavior_Dash Board.pbix>)
+
+![📊 Customer Behaviour Dashboard](customer_behaviour_dashboard.png)
+
+The Power BI dashboard presents customer shopping patterns through interactive visualizations and key performance indicators.
+
+### 📌 Dashboard Highlights
+
+- 📈 Key Performance Indicators (KPIs)
+- 👥 Customer segmentation
+- 💵 Revenue trends
+- 💸 Discount effectiveness
+- 🚚 Shipping distribution
+- 🏷️ Product and category performance
+
+---
+
+## 📄 Project Presentation
+
+**📑 Presentation:** [Customer Shopping Behavior Analysis PDF](<Customer-Shopping-Behavior-Analysis .pdf>)
+
+The project presentation summarizes the business problem, analytical approach, major findings, and recommendations from the customer shopping behavior analysis.
+
+---
+
+## 🔍 Data Validation
+
+Data accuracy and consistency were checked by comparing SQL query results with Power BI dashboard data.
+
+### ✅ Validation Activities
+
+- 🗄️ **SQL Record Count:** Used `COUNT(*)` to verify the total number of records in the SQL table.
+- 📊 **Power BI Cross-Check:** Compared the SQL record count with the total displayed in the Power BI Matrix visual.
+- 🔍 **Consistency Check:** Used this comparison to check that the data represented in Power BI was consistent with the SQL table.
+
+### 📂 Validation Files
+
+- 📑 [Customer Shopping Behavior Validation Report](Customer_Shopping_Behavior_Validation_Report.pdf)
+- 🗄️ [Data Validation SQL Queries](customer_data_validation_queries.sql)
+
+This validation step helped verify the data used for dashboard reporting and business analysis.
 
 ---
 
@@ -269,7 +279,7 @@ The model consists of a single main table named **`public customer`**.
 - 🛍️ Customer buying behavior
 - 🔄 Repeat vs. one-time buyers
 - 💸 Impact of discounts
-- ⭐ Rating influence on purchases
+- ⭐ Product rating analysis
 - 🌦️ Seasonal demand trends
 - 📦 Subscription behavior
 - 👥 Customer segmentation by age group and purchasing patterns
@@ -282,7 +292,7 @@ The model consists of a single main table named **`public customer`**.
 - 💵 **Average Order Value:** $59.76
 - ⭐ **Average Customer Rating:** 3.75/5
 - 📦 **Subscription Distribution:** 73% non-subscribers and 27% subscribers.
-- 👥 **Customer Segmentation:** Analyzed customers by purchase category, age group, and shipping preference.
+- 👥 **Customer Segmentation:** Analyzed customers by purchase category, age group, and purchasing patterns.
 - 🔄 **Repeat Purchases:** Subscribers showed a higher repeat-purchase rate than non-subscribers.
 
 ---
@@ -303,12 +313,14 @@ The model consists of a single main table named **`public customer`**.
 ## 🔄 Project Workflow
 
 1. 📥 Data collection
-2. 🧹 Data cleaning using Python
-3. 🔎 Exploratory data analysis
-4. 🗄️ SQL-based business analysis using pgAdmin
-5. 📊 Dashboard development in Power BI
-6. 🔍 Data validation and cross-verification
-7. 💡 Business recommendations
+2. 🏗️ Understanding the project architecture and data model
+3. 🧹 Data cleaning using Python
+4. 🔎 Exploratory data analysis
+5. 🗄️ SQL-based business analysis using pgAdmin
+6. 📊 Dashboard development in Power BI
+7. 📄 Project presentation
+8. 🔍 Data validation and cross-verification
+9. 💡 Business recommendations
 
 ---
 
