@@ -21,7 +21,7 @@
 
 | Resource | File |
 |---|---|
-| 🏗️ Project Architecture | [Architecture Diagram](project_architecture.png) |
+| 🏗️ Project Architecture | [Architecture Diagram](Project_Architecture.jpeg) |
 | 🧩 Data Model | [Model View](model_view.png) |
 
 ### 📁 4. Dataset
@@ -129,7 +129,7 @@ This project analyzes customer shopping data to understand how customers make pu
 
 The project follows a structured data analytics workflow, starting with raw customer data and progressing through data cleaning, SQL analysis, and Power BI visualization to generate business insights.
 
-![🏗️ Project Architecture](project_architecture.png)
+![🏗️ Project Architecture](Project_Architecture.jpeg)
 
 ### 🔄 Project Architecture Flow
 
@@ -329,7 +329,7 @@ This validation step helped verify the data used for dashboard reporting and bus
 1. 📥 Clone the repository.
 2. 📦 Install the required Python libraries, such as `pandas`.
 3. 📓 Open and run `Customer_Shopping_Behavior_Analysis.ipynb`.
-4. 🗄️ Import the dataset into your PostgreSQL database and connect using pgAdmin.
+4. 🗄️ Import the dataset into your database and connect using pgAdmin.
 5. 🔎 Execute the SQL analysis queries in pgAdmin.
 6. ✅ Execute the data validation queries.
 7. 📊 Open `Customer_Behavior_Dash Board.pbix` in Power BI Desktop.
@@ -396,4 +396,4 @@ Overall, the project demonstrates how data analytics can help businesses underst
 
 **📌 Project Category:** Customer Behavior Analytics
 
-**🎯 Focus Areas:** Python | SQL | Power BI | Data Analysis | Business Insights
+**🎯 Focus Areas:** Python | SQL | pgAdmin | Power BI | Data Analysis | Business Insights
